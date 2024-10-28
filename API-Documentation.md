@@ -2,11 +2,23 @@ This is a document relating to the various API routes that currently exist.
 
 <details>
 
+<summary>Web API Routes</summary>
+
+# Get:
+Request: GET `https://localhost:7101/api/health`
+<br/>
+200 Response:
+```
+OK
+```
+
+</details>
+
+<details>
+
 <summary>Product API Routes</summary>
 
-# Product:
-
-### Get:
+# Get:
 Request: GET `https://localhost:7101/api/Product/13453b49-1e14-4e00-1131-08dcf762d41e`
 <br/>
 200 Response:
@@ -39,7 +51,7 @@ Request: GET `https://localhost:7101/api/Product/13453b49-1e14-4e00-1131-08dcf76
 }
 ```
 
-### GetAll:
+# GetAll:
 Request: GET `https://localhost:7101/api/Product`
 <br/>
 200 Response:
@@ -74,7 +86,7 @@ Request: GET `https://localhost:7101/api/Product`
 ]
 ```
 
-### Create:
+# Create:
 Request: POST `https://localhost:7101/api/Product`
 ```
 {
@@ -113,8 +125,68 @@ Request: POST `https://localhost:7101/api/Product`
 }
 ```
 
-### Delete:
+# Delete:
 Request: DELETE `https://localhost:7101/api/Product/13453b49-1e14-4e00-1131-08dcf762d41e`
+<br/>
+204 Response.
+</details>
+
+<details>
+
+<summary>Language API Routes</summary>
+
+# GetAll:
+Request: GET `https://localhost:7101/api/Language`
+<br/>
+200 Response:
+```
+[
+  {
+    "code": "es-MX",
+    "isDefault": false,
+    "translations": [],
+    "id": "42fa4285-8a91-43c9-cec3-08dcf762c4b5"
+  },
+  {
+    "code": "de",
+    "isDefault": false,
+    "translations": [],
+    "id": "97561937-8de9-4ed8-cec4-08dcf762c4b5"
+  },
+  {
+    "code": "en-US",
+    "isDefault": true,
+    "translations": [],
+    "id": "1bc7d4f7-436f-4794-b264-bb1663ca6671"
+  }
+]
+```
+
+# Create:
+Request: POST `https://localhost:7101/api/Language`
+```
+{
+  "code": "de"
+}
+```
+<br/>
+201 Response:
+
+```
+{
+  "id": "97561937-8de9-4ed8-cec4-08dcf762c4b5",
+  "code": "de",
+  "isDefault": false
+}
+```
+
+# SetDefault:
+Request: PUT `https://localhost:7101/api/Language/SetDefault/1bc7d4f7-436f-4794-b264-bb1663ca6671`
+<br/>
+204 Response.
+
+# Delete:
+Request: DELETE `https://localhost:7101/api/Language/13453b49-1e14-4e00-1131-08dcf762d41e`
 <br/>
 204 Response.
 </details>

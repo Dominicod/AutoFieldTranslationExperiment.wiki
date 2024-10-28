@@ -4,7 +4,7 @@ This is a document relating to the various API routes that currently exist.
 
 <summary>Web API Routes</summary>
 
-# Get:
+# Get Health:
 Request: GET `https://localhost:7101/api/health`
 <br/>
 200 Response:
@@ -18,7 +18,7 @@ OK
 
 <summary>Product API Routes</summary>
 
-# Get:
+# Get Product:
 Request: GET `https://localhost:7101/api/Product/13453b49-1e14-4e00-1131-08dcf762d41e`
 <br/>
 200 Response:
@@ -51,7 +51,7 @@ Request: GET `https://localhost:7101/api/Product/13453b49-1e14-4e00-1131-08dcf76
 }
 ```
 
-# GetAll:
+# GetAll Products:
 Request: GET `https://localhost:7101/api/Product`
 <br/>
 200 Response:
@@ -86,7 +86,7 @@ Request: GET `https://localhost:7101/api/Product`
 ]
 ```
 
-# Create:
+# Create Product:
 Request: POST `https://localhost:7101/api/Product`
 ```
 {
@@ -125,7 +125,7 @@ Request: POST `https://localhost:7101/api/Product`
 }
 ```
 
-# Delete:
+# Delete Product:
 Request: DELETE `https://localhost:7101/api/Product/13453b49-1e14-4e00-1131-08dcf762d41e`
 <br/>
 204 Response.
@@ -135,7 +135,7 @@ Request: DELETE `https://localhost:7101/api/Product/13453b49-1e14-4e00-1131-08dc
 
 <summary>Language API Routes</summary>
 
-# GetAll:
+# GetAll Languages:
 Request: GET `https://localhost:7101/api/Language`
 <br/>
 200 Response:
@@ -162,7 +162,7 @@ Request: GET `https://localhost:7101/api/Language`
 ]
 ```
 
-# Create:
+# Create Language:
 Request: POST `https://localhost:7101/api/Language`
 ```
 {
@@ -180,12 +180,12 @@ Request: POST `https://localhost:7101/api/Language`
 }
 ```
 
-# SetDefault:
+# SetDefault Language:
 Request: PUT `https://localhost:7101/api/Language/SetDefault/1bc7d4f7-436f-4794-b264-bb1663ca6671`
 <br/>
 204 Response.
 
-# Delete:
+# Delete Language:
 Request: DELETE `https://localhost:7101/api/Language/13453b49-1e14-4e00-1131-08dcf762d41e`
 <br/>
 204 Response.

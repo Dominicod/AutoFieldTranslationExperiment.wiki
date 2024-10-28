@@ -125,6 +125,17 @@ Request: POST `https://localhost:7101/api/Product`
 }
 ```
 
+# Update Product:
+Request: PUT `https://localhost:7101/api/Product`
+```
+{
+  "id": "ba9278ee-90c3-47a7-8931-08dcf766a206",
+  "name": "Hello World - Changed"
+}
+```
+<br/>
+204 Response.
+
 # Delete Product:
 Request: DELETE `https://localhost:7101/api/Product/13453b49-1e14-4e00-1131-08dcf762d41e`
 <br/>

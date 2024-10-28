@@ -130,19 +130,16 @@ Request: GET `https://localhost:7101/api/Language`
   {
     "code": "es-MX",
     "isDefault": false,
-    "translations": [],
     "id": "42fa4285-8a91-43c9-cec3-08dcf762c4b5"
   },
   {
     "code": "de",
     "isDefault": false,
-    "translations": [],
     "id": "97561937-8de9-4ed8-cec4-08dcf762c4b5"
   },
   {
     "code": "en-US",
     "isDefault": true,
-    "translations": [],
     "id": "1bc7d4f7-436f-4794-b264-bb1663ca6671"
   }
 ]
